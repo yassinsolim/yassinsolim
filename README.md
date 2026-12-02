@@ -4,6 +4,8 @@ Check out my website: [yassin.app](https://yassin.app/)
 
 Join my Discord: [yassin.app/discord](https://yassin.app/discord)
 
+My ports: [yassin.app/discord](https://yassin.app/ports)
+
 <!--
 **yassinsolim/yassinsolim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
